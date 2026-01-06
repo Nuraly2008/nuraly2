@@ -1,14 +1,14 @@
 package Nuraly;
-public class Patient {
+import NuralyNew.Person;
+public   class Patient extends Person {
     private String fullname;
     private int age;
     private int id;
     private String diagnosis;
 
     public Patient(int id,String fullname,int age,String diagnosis) {
-        this.fullname = fullname;
+        super(id, fullname);
         this.age = age;
-        this.id = id;
         this.diagnosis=diagnosis;
     }
 

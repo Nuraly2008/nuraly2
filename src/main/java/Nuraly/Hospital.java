@@ -1,5 +1,5 @@
 package Nuraly;
-public class Hospital{
+public  class Hospital{
     private String name;
     private String adress;
     private int number;
